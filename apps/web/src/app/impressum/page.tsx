@@ -47,8 +47,8 @@ export default function ImpressumPage() {
             </p>
             <p>
               <span className="font-medium text-gray-600">E-Mail:</span>{" "}
-              <a href="mailto:normanpendzich@gmail.com" className="text-cyan-800 hover:text-cyan-950 underline underline-offset-2">
-                normanpendzich@gmail.com
+              <a href="mailto:n.pendzich@politiklar.de" className="text-cyan-800 hover:text-cyan-950 underline underline-offset-2">
+                n.pendzich@politiklar.de
               </a>
             </p>
             <p>
