@@ -1,17 +1,12 @@
-import Image from "next/image";
-
 export default function Hero() {
   return (
-    <section className="relative w-full h-[460px] sm:h-[500px] md:h-[552px] overflow-hidden bg-white">
-      {/* Background Hero Image */}
-      <Image
-        src="/images/hero.jpg"
-        alt="Deutscher Bundestag Plenarsaal"
-        fill
-        priority
-        sizes="100vw"
-        className="object-cover object-center"
-      />
+    <section
+      className="relative w-full h-[460px] sm:h-[500px] md:h-[552px] overflow-hidden"
+      style={{
+        background:
+          "linear-gradient(135deg, #0f172a 0%, #1e293b 55%, #334155 100%)",
+      }}
+    >
 
       {/* Figma Rectangle 3: Dark Overlay with 0.22 (22%) opacity */}
       <div
